@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b91c1c">
+  <meta name="description" content="ALERT EMERGENCY personal safety app">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>ALERT EMERGENCY</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="brand-icon">✚</span><div><b>ALERT EMERGENCY</b><small>Your safety companion</small></div></div>
+    <select id="language" aria-label="Language">
+      <option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow" id="eyebrow">PERSONAL SAFETY</p>
+      <h1 id="greeting">Your safety matters.</h1>
+      <p id="subheading">Stay prepared. Get help when you need it.</p>
+    </section>
+
+    <section class="sos-card">
+      <p class="eyebrow light" id="emergencyLabel">EMERGENCY ASSISTANCE</p>
+      <button id="sos" class="sos-button" aria-label="Start emergency countdown"><span> SOS </span><small id="tapText">TAP FOR HELP</small></button>
+      <p id="sosStatus" class="status" aria-live="polite">Demo mode: no alert will be sent automatically.</p>
+      <button id="cancel" class="cancel hidden">Cancel countdown</button>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <div class="panel-head"><span class="tile-icon blue">⌖</span><div><h2 id="locationTitle">My Location</h2><p id="locationHint">Get your current GPS position</p></div></div>
+        <button id="getLocation" class="action">Get location</button>
+        <p id="locationResult" class="result">Location not checked yet.</p>
+        <button id="shareLocation" class="action secondary" disabled>Share location</button>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head"><span class="tile-icon green">☎</span><div><h2 id="contactsTitle">Emergency Contacts</h2><p id="contactsHint">Save trusted people on this device</p></div></div>
+        <form id="contactForm">
+          <input id="contactName" placeholder="Contact name" maxlength="40" required>
+          <input id="contactPhone" placeholder="Phone number" inputmode="tel" maxlength="20" required>
+          <button class="action" type="submit">Add contact</button>
+        </form>
+        <ul id="contactList" class="contacts"></ul>
+      </article>
+    </section>
+
+    <section class="panel safety">
+      <h2 id="quickTitle">Quick help</h2>
+      <p id="quickHint">If you are in immediate danger in India, call the official emergency number.</p>
+      <a class="call" href="tel:112">Call 112 (India)</a>
+      <p class="note">Use only when you need emergency assistance. This app is a prototype; it does not contact police, ambulance services, or your saved contacts automatically.</p>
+    </section>
+  </main>
+  <footer>ALERT EMERGENCY · Prototype · Keep your phone charged and emergency contacts updated.</footer>
+  <script src="app.js"></script>
+</body>
+</html>

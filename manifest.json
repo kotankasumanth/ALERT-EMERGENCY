@@ -1,0 +1,10 @@
+{
+  "name": "ALERT EMERGENCY",
+  "short_name": "ALERT SOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#b91c1c",
+  "description": "Personal safety and emergency preparedness prototype",
+  "icons": []
+}
